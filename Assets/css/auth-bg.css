@@ -1,0 +1,11 @@
+/* auth-bg.css – background gradient when no image is available */
+.auth-bg-overlay {
+    background: linear-gradient(
+        160deg,
+        #06091a 0%,
+        #0d1b3e 30%,
+        #1a2f6e 60%,
+        #0a1628 100%
+    ) !important;
+    filter: none !important;
+}
